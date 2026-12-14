@@ -1,37 +1,31 @@
-# Hi, I'm Emre 👋
+# Emre
 
-Student at TU Delft. I train language models on a budget and make computers check my maths, because I don't trust myself to.
+Student at TU Delft. I work on training language models with limited compute and on formal mathematics in Lean 4.
 
-- 🧠 **Right now:** squeezing small LLMs out of a single GPU
-- 📐 **Also:** writing proofs in Lean, where "trust me" doesn't compile
-- 🧗 **Off-screen:** climbing (and sometimes turning the climbing wall into a game)
+## Language models
 
-## 🧠 Language models
-
-**[turkish-llm-125m](https://github.com/emre9690/turkish-llm-125m)** · a 124.5M-parameter Turkish model trained from scratch: tokenizer, data pipeline, training and in-browser inference.
+**[turkish-llm-125m](https://github.com/emre9690/turkish-llm-125m)**: a 124.5M-parameter Turkish language model trained from scratch, covering tokenizer training, data pipeline, training and in-browser inference.
 
 | | |
 | --- | --- |
-| Training data | 2.5B Turkish tokens (FineWeb-2) |
-| Hardware | one NVIDIA A10G, ~18 hours |
-| Total cost | ~$24 of AWS. Yes, really |
-| Result | 1.336 bits/byte on BOUN, beating GPT-2 Turkish (1.539) |
+| Architecture | GPT-2-style decoder, 12 layers, 1,024-token context |
+| Training data | 2.5B tokens from FineWeb-2 Turkish |
+| Compute | One NVIDIA A10G, ~18.4 hours, ~$24 |
+| Evaluation | 1.336 bits per byte on BOUN, vs. 1.539 for GPT-2 Turkish Cased |
 
-[▶ Try it in your browser](https://huggingface.co/spaces/eozer1/turkish-llm-125m-demo) · [🤗 Model](https://huggingface.co/eozer1/turkish-llm-125m)
+[Browser demo](https://huggingface.co/spaces/eozer1/turkish-llm-125m-demo) · [Model on Hugging Face](https://huggingface.co/eozer1/turkish-llm-125m)
 
-## 📐 Formal maths
+## Formal mathematics
 
-I write proofs in [Lean 4](https://lean-lang.org), where a machine checks every step and "obviously" is not an argument.
+- **[math](https://github.com/emre9690/math)**: proofs written in Lean 4
+- **[verifier](https://github.com/emre9690/verifier)**: fork of a tool that reruns Lean proofs in isolation and checks them independently
 
-- **[math](https://github.com/emre9690/math)** · my Lean submissions
-- **[verifier](https://github.com/emre9690/verifier)** · fork of a tool that reruns Lean proofs in isolation and checks them independently
+## Other projects
 
-## 🛠️ Other things I've built
+- **[WebLab Downloader](https://github.com/emre9690/WebLab-TUD-DL)**: browser extension that exports TU Delft WebLab folders as Markdown
+- **[Kilter Games](https://github.com/emre9690/kilter_board_game)**: browser games played on a Kilter climbing board over Bluetooth ([live](https://kiltergame.vercel.app))
+- **[StadKompas](https://github.com/emre9690/HackNL)**: app for finding recurring social activities in Rotterdam, built at HackNL
 
-- **[WebLab Downloader](https://github.com/emre9690/WebLab-TUD-DL)** · browser extension that turns TU Delft WebLab folders into Markdown, ready for studying with AI
-- **[Kilter Games](https://github.com/emre9690/kilter_board_game)** · arcade games on a Kilter climbing board. [Play it](https://kiltergame.vercel.app)
-- **[StadKompas](https://github.com/emre9690/HackNL)** · helps newcomers find recurring social spots in Rotterdam. Built in 24h at HackNL
+## Contact
 
-## 📫 Say hi
-
-Open an issue on any repo, or find me on [Hugging Face](https://huggingface.co/eozer1).
+[Hugging Face](https://huggingface.co/eozer1) · or open an issue on any repository
